@@ -10,8 +10,8 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://pre-ocampe
 
 // Links de convite dos grupos de WhatsApp. Todos entram pelo primeiro link da lista.
 // Quando o grupo lotar, tire o link dele e o próximo assume. Ao criar um grupo novo, adicione no fim.
-// TODO: colar os links dos grupos do Preço Campeão. Lista vazia: os botões levam para a seção de exemplos.
-export const LINKS_WHATSAPP: string[] = [];
+// Lista vazia: os botões levam para a seção de exemplos.
+export const LINKS_WHATSAPP: string[] = ["https://chat.whatsapp.com/I5Bf6pqm8676CuNMaN8V5Y"];
 
 // TODO: link do canal do Telegram. Vazio: o botão do Telegram some da página.
 export const TELEGRAM = "";
