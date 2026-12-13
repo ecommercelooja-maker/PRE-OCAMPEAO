@@ -50,7 +50,7 @@ const DOCS: Record<string, Doc> = {
     descricao: `Quais cookies o ${MARCA} usa, como funciona o consentimento e como desativar no navegador.`,
     secoes: [
       ["O que são cookies", "São pequenos arquivos salvos no navegador que ajudam a lembrar preferências e medir o uso do site."],
-      ["Como usamos", "Com o seu aceite, usamos cookies de medição (Google Analytics) e de anúncios (Google Ads) para saber de onde vêm as visitas e quais anúncios funcionam. Não usamos cookies para identificar você pessoalmente."],
+      ["Como usamos", "Com o seu aceite, usamos cookies de medição (Google Analytics) e de anúncios (Google Ads), gerenciados pelo Google Tag Manager, para saber de onde vêm as visitas e quais anúncios funcionam. Não usamos cookies para identificar você pessoalmente."],
       ["Seu consentimento", "Antes do aceite, os cookies de medição e de anúncios ficam desativados: usamos o Modo de Consentimento do Google com armazenamento de anúncios e de análise negados. Você pode recusar no aviso de cookies sem perder nenhuma função do site."],
       ["Como desativar", "Você pode bloquear ou apagar cookies nas configurações do seu navegador. O site continua funcionando normalmente."],
     ],

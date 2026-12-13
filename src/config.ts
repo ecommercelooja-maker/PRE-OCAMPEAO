@@ -38,6 +38,11 @@ export const MOSTRAR_PRECOS = false;
 export const ADS_ID = process.env.NEXT_PUBLIC_GADS_ID || "";
 export const ADS_ROTULO = process.env.NEXT_PUBLIC_GADS_LABEL || ""; // conversão "Entrar no grupo"
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || ""; // ex.: G-XXXXXXX (só é configurado junto com a tag do Ads)
+// Google Tag Manager. As tags (Ads, GA4, pixels) passam a ser configuradas no painel do GTM.
+// Pode ser trocado na Vercel por NEXT_PUBLIC_GTM_ID; com "" o GTM não carrega.
+export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-PBVF33P3";
+// Há alguma ferramenta de medição ativa? Controla o aviso de cookies e o Consent Mode.
+export const TEM_MEDICAO = Boolean(ADS_ID || GTM_ID);
 // Onde fica salva a escolha do aviso de cookies ("sim" ou "nao").
 export const CHAVE_COOKIES = "pc-cookies";
 

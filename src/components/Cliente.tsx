@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { IconeTelegram, IconeWhats } from "@/components/Marca";
-import { ADS_ID, CHAVE_COOKIES, MARCA, SITE_URL, TEXTO_INDICACAO } from "@/config";
+import { CHAVE_COOKIES, MARCA, SITE_URL, TEM_MEDICAO, TEXTO_INDICACAO } from "@/config";
 import { converter, rastrear } from "@/lib/rastreio";
 
 /* ------------------------------------------------------------------ */
@@ -178,14 +178,14 @@ export function Indicar() {
 
 /* ------------------------------------------------------------------ */
 /* Aviso de cookies (LGPD) + Consent Mode v2 do Google.                 */
-/* A tag é carregada no layout raiz (só com NEXT_PUBLIC_GADS_ID), já    */
-/* com tudo "denied" e aplicando a escolha salva em visitas anteriores. */
+/* GTM e Google tag são carregados no layout raiz, já com tudo         */
+/* "denied" e aplicando a escolha salva em visitas anteriores.          */
 /* ------------------------------------------------------------------ */
 type JanelaMedicao = Window & { gtag?: (...a: unknown[]) => void };
 
 export function Cookies() {
   const [mostrar, setMostrar] = useState(false);
-  const ativa = Boolean(ADS_ID);
+  const ativa = TEM_MEDICAO;
 
   useEffect(() => {
     if (!ativa) return;
